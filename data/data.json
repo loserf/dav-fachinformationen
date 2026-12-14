@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T16:42:45Z",
+    "generatedAt": "2026-12-14T22:00:41Z",
     "source": "https://aktuar.de/de/wissen/fachinformationen/, https://github.com/DeutscheAktuarvereinigung, https://actuview.com/",
     "totalItems": 802,
     "byType": {
+      "Richtlinie": 16,
       "actuview": 469,
-      "GitHub-Material": 28,
       "Ergebnisbericht": 252,
       "Hinweis": 40,
-      "Richtlinie": 16,
-      "Use Case": 5
+      "Use Case": 5,
+      "GitHub-Material": 28
     }
   },
   "items": [
